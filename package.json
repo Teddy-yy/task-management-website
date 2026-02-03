@@ -1,0 +1,22 @@
+{
+  "name": "1.task-management-website",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "sass": "sass scss:assets/css -w"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Teddy-yy/task-management-website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Teddy-yy/task-management-website/issues"
+  },
+  "homepage": "https://github.com/Teddy-yy/task-management-website#readme"
+}
