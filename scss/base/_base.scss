@@ -1,0 +1,19 @@
+*, ::after, ::before {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 1.6rem;
+    font-family: "Sora", sans-serif;
+    color: #858B93;
+    background: #131517;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}

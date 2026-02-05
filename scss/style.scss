@@ -1,0 +1,138 @@
+@use "./base";
+@use "./abstracts";
+
+
+/* Header */
+.header {
+    padding: 40px 0;
+
+    &__inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__cta {
+        display: flex;
+        align-items: center;
+        gap: 44px;
+    }
+
+    &__btn {
+        min-width: 110px;
+        height: 40px;
+
+        @include abstracts.screen(sm) {
+            min-width: 80px;
+            height: 30px;
+
+            font-size: 12px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 12px; /* 100% */
+        }
+    }
+
+    &__menu-icon {
+        cursor: pointer;
+    }
+}
+
+/* Navbar */
+.navbar {
+    &__list {
+        display: flex;
+    }
+
+    &__link {
+        position: relative;
+        padding: 8px 18px;
+        font-size: 1.6rem;
+        line-height: 150%;
+        transition: color .2s;
+
+        &:not(&--current):hover {
+            color: #F9F9F9;
+        }
+
+        @include abstracts.screen(md) {
+            display: block;
+            padding: 16px 0;
+        }
+
+        &--current {
+            color: #F9F9F9;
+
+            &::after {
+                position: absolute;
+                left: 18px;
+                bottom: 5px;
+                content: '';
+                width: 21px;
+                height: 2px;
+                background: #6AEA5C;
+
+                @include abstracts.screen(lg) {
+                    display: none;
+                }
+            }
+        }
+    }
+}
+
+/* Mobile Header */
+.mobile {
+    position: relative;
+
+    &-close {
+        position: absolute;
+        top: 0;
+        right: 0;
+        padding: 15px 20px;
+        filter: brightness(0) saturate(100%) invert(95%) sepia(100%) saturate(212%) hue-rotate(174deg) brightness(109%) contrast(95%);
+        z-index: 1;
+
+        &:hover {
+            opacity: 0.8;
+        }
+    }
+
+    &-drawer {
+        position: fixed;
+        inset: 0 40% 0 0;
+        padding: 60px;
+        background: #282C30;
+        transform: translate(-100%);
+        transition: transform .5s ease;
+        z-index: 1;
+
+        @include abstracts.screen(sm) {
+            inset: 0;
+            padding: 40px;
+        }
+    }
+
+    &-nav {
+        margin-top: 30px;
+    }
+
+    &-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgb(58, 62, 66, 0.2);
+        z-index: 0;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity, visibility;
+        transition-duration: .5s;
+    }
+
+    &-checkbox:checked ~ &-drawer {
+        transform: translate(0);
+    }
+
+    &-checkbox:checked ~ &-overlay {
+        opacity: 1;
+        visibility: visible;
+    }
+}

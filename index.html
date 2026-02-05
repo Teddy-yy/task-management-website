@@ -30,9 +30,68 @@
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
 
     <!-- Style -->
-    <link rel="stylesheet" href="./assets/css/main.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 <body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <!-- Logo -->
+                <a href="#!" class="logo">
+                    <img src="./assets/icons/logo.svg" alt="">
+                </a>
     
+                <!-- Navbar -->
+                <navbar class="navbar d-md-none">
+                    <ul class="navbar__list" id="pc-nav">
+                        <li class="navbar__item"><a href="#!" class="navbar__link navbar__link--current">Home</a></li>
+                        <li class="navbar__item"><a href="#!" class="navbar__link">Products</a></li>
+                        <li class="navbar__item"><a href="#!" class="navbar__link">Guidlines</a></li>
+                        <li class="navbar__item"><a href="#!" class="navbar__link">Review</a></li>
+                        <li class="navbar__item"><a href="#!" class="navbar__link d-none d-sm-block">Sign In</a></li>
+                    </ul>
+                </navbar>
+    
+                <div class="header__cta">
+                    <!-- CTA -->
+                    <a href="#!" class="btn btn--outline header__btn d-sm-none">Sign In</a>
+    
+                    <!-- Menu Header -->
+                    <label for="mobile-checkbox" class="header__menu-icon d-none d-md-block">
+                        <img src="./assets/icons/menu.svg" alt="">
+                    </label>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Mobile & Tablet header -->
+    <header class="mobile-header">
+        <input type="checkbox" class="mobile-checkbox" id="mobile-checkbox" hidden>
+
+        <!-- Overlay -->
+        <label for="mobile-checkbox" class="mobile-overlay"></label>
+
+        <!-- Drawer -->
+        <div class="mobile-drawer">
+            <label for="mobile-checkbox" class="d-none d-sm-block">
+                <img src="./assets/icons/close.svg" alt="" class="mobile-close">
+            </label>
+
+            <!-- Logo -->
+            <a href="#!" class="logo">
+                <img src="./assets/icons/logo.svg" alt="">
+            </a>
+
+            <!-- Nav -->
+            <ul class="mobile-nav" id="mobile-nav"></ul>
+            <script>
+                const pcNav = document.querySelector('#pc-nav');
+                const mobileNav = document.querySelector('#mobile-nav');
+
+                mobileNav.innerHTML = pcNav.innerHTML;
+            </script>
+        </div>
+    </header>
 </body>
 </html>
