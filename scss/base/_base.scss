@@ -16,4 +16,19 @@ body {
 a {
     text-decoration: none;
     color: inherit;
+    outline: none;
+}
+
+.heading {
+    color: #F9F9F9;
+    font-size: 4rem;
+    font-weight: 600;
+    line-height: 125%;
+
+    &--highlight {
+        background: linear-gradient(90deg, #EB9204 -33.14%, #83E868 116.38%);
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
 }

@@ -1,12 +1,16 @@
 @use "../abstracts";
 
 .btn {
-    display: flex;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
+
     height: 54px;
     min-width: 199px;
     border-radius: 8px;
+
+    color: #F9F9F9;
+    line-height: 162.5%;
     transition: opacity .2s;
 
     @include abstracts.screen(sm) {
@@ -36,4 +40,9 @@
 
         line-height: 150%;
     }
+}
+
+/* Hero */
+.hero {
+
 }

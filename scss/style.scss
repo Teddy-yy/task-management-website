@@ -4,12 +4,17 @@
 
 /* Header */
 .header {
-    padding: 40px 0;
+    padding-top: 32px;
+
+    @include abstracts.screen(sm) {
+        padding: 40px 20px;
+    }
 
     &__inner {
         display: flex;
         align-items: center;
         justify-content: space-between;
+        padding: 8px 0;
     }
 
     &__cta {
@@ -134,5 +139,126 @@
     &-checkbox:checked ~ &-overlay {
         opacity: 1;
         visibility: visible;
+    }
+}
+
+/* Hero */
+.hero {
+    position: relative;
+    margin-top: 72px;
+    padding: 70px 0;
+    text-align: center;
+
+    // Content
+    &__heading {
+        font-size: 6rem;
+        font-weight: 700;
+        line-height: 116.667%;
+        max-width: 783px;
+        margin: 0 auto;
+
+        &--highlight {
+            display: inline-flex;
+            position: relative;
+            border: 1px dotted #858B93;
+            padding: 0 4px;
+
+            &-deco {
+                position: absolute;
+
+                &:nth-child(1) {
+                    left: -9px;
+                    top: -9px;
+                }
+
+                &:nth-child(2) {
+                    right: -9px;
+                    top: -9px;
+                }
+
+                &:nth-child(3) {
+                    bottom: -9px;
+                    left: -9px;
+                }
+
+                &:nth-child(4) {
+                    bottom: -9px;
+                    right: -9px;
+                }
+            }
+        }
+    }
+
+    &__desc {
+        margin: 34px auto 0;
+        max-width: 447px;
+        line-height: 162.5%;
+    }
+
+    &__cta {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        margin-top: 44px;
+    }
+
+    &__btn {
+        background: #282C30;
+        box-shadow: 1px 8px 45px 0 rgba(0, 0, 0, 0.25);
+    }
+
+    &__deco-img {
+        position: absolute;
+        
+        &:nth-child(1) {
+            left: 27px;
+            top: 8px;
+        }
+
+        &:nth-child(2) {
+            right: 27px;
+            top: 8px;
+        }
+    }
+
+    // Media
+    &__media {
+        margin-top: 111px;
+        text-align: initial;
+    }
+}
+
+.dashboard {
+    position: relative;
+    margin-left: 200px;
+
+    &__img {
+        position: relative;
+        max-width: 848px;
+        z-index: 1;
+    }
+
+    &__card {
+        position: absolute;
+        left: -75px;
+        top: 177px;
+        max-width: 216px;
+        z-index: 2;
+    }
+
+    &__deco-img {
+        position: absolute;
+
+        &:nth-child(1) {
+            left: -121px;
+            top: 350px;
+        }
+
+        &:nth-child(2) {
+            top: 158px;
+            right: 220px;
+            z-index: 0;
+        }
     }
 }
